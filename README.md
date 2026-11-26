@@ -1,6 +1,6 @@
 # Motor de Validación Lógica: El Consultor de Despliegue en la Nube
 
-Proyecto correspondiente al curso **Matemática Discreta 1 (FUN-03)**, sección **FCV1**, periodo **C3-2026**, en **Universidad CENFOTEC** (Grupo 5 — Ana Valeria Barquero Sancho).
+Proyecto correspondiente al curso **Matemática Discreta 1 (FUN-03)**, sección **FCV1**, periodo **C3-2026**, en **Universidad CENFOTEC** (Grupo 5 —  Valeria Barquero Sancho).
 
 ## Descripción del proyecto
 Sistema experto basado en lógica proposicional diseñado para evaluar si una configuración de infraestructura cloud es lógicamente consistente con las reglas del dominio de **El Consultor de Despliegue en la Nube**, identificando qué regla se incumple cuando existe incompatibilidad.
